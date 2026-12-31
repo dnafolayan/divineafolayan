@@ -1,30 +1,37 @@
 [
     {
         "id": 1,
+        "title": "Ascii Motion",
+        "description": "A real-time ASCII animation generator that converts video frames into ASCII art and displays them in the terminal.",
+        "technologies": ["Python", "PIL"],
+        "link": "https://github.com/dnafolayan/ascii-motion"
+    },
+    {
+        "id": 2,
+        "title": "Relay",
+        "description": "A school information delivery system designed to make communicating announcements to students, parents, and staff more reliable and efficient.",
+        "technologies": ["Python", "FastAPI", "PostgreSQL", "Redis", "Alembic"],
+        "link": "https://github.com/dnafolayan/relay"
+    },
+    {
+        "id": 3,
         "title": "CLI Task Scheduler",
         "description": "A lightweight, Python-based task scheduler that runs commands on a defined schedule, logs results, and handles both success and error outputs.",
         "technologies": ["Python", "argparse", "subprocess"],
         "link": "https://github.com/dnafolayan/cli-task-scheduler"
     },
     {
-        "id": 2,
+        "id": 4,
         "title": "File Organizer",
         "description": "A Python script designed to help you organize files in a folder based on their extensions.",
         "technologies": ["Python", "os", "pathlib"],
         "link": "https://github.com/dnafolayan/file-organizer"
     },
     {
-        "id": 3,
+        "id": 5,
         "title": "Notes API",
         "description": "A REST API built with Go for managing notes with database integration.",
         "technologies": ["Go", "Gin", "SQLite", "REST API"],
         "link": "https://github.com/dnafolayan/notes-api"
-    },
-    {
-        "id": 4,
-        "title": "Ascii Motion",
-        "description": "A real-time ASCII animation generator that converts video frames into ASCII art and displays them in the terminal.",
-        "technologies": ["Python", "PIL"],
-        "link": "https://github.com/dnafolayan/ascii-motion"
     }
 ]

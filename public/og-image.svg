@@ -1,20 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
   <title id="title">Divine Afolayan | Backend Engineer</title>
-  <desc id="description">Portfolio preview featuring Divine Afolayan's name and backend engineering focus.</desc>
-  <defs>
-    <radialGradient id="glow" cx="88%" cy="16%" r="75%">
-      <stop offset="0" stop-color="#b5f36b" stop-opacity=".18" />
-      <stop offset="1" stop-color="#080b09" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#080b09" />
-  <rect width="1200" height="630" fill="url(#glow)" />
-  <rect x="60" y="60" width="1080" height="510" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".12" />
-  <circle cx="112" cy="125" r="7" fill="#b5f36b" />
-  <text x="138" y="134" fill="#d5decf" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="4">PORTFOLIO · NIGERIA</text>
-  <text x="108" y="300" fill="#f5f7f3" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Divine Afolayan</text>
-  <text x="110" y="382" fill="#b5f36b" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="600">Backend Engineer</text>
-  <text x="110" y="450" fill="#c4cbc0" font-family="Arial, Helvetica, sans-serif" font-size="25">Reliable APIs · Developer tools · Intelligent systems</text>
-  <path d="M110 500h980" stroke="#ffffff" stroke-opacity=".12" />
-  <text x="110" y="540" fill="#aeb8a6" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="2">GO  ·  PYTHON  ·  FASTAPI  ·  POSTGRESQL</text>
+  <desc id="description">A dark work ledger introducing Divine Afolayan and listing selected engineering projects.</desc>
+  <rect width="1200" height="630" fill="#0b100f" />
+  <rect x="36" y="34" width="1128" height="562" fill="#111916" stroke="#344239" />
+  <path d="M36 93h1128M452 93v503" stroke="#344239" />
+  <text x="72" y="72" fill="#a6b3aa" font-family="'DM Mono', 'Courier New', monospace" font-size="16" letter-spacing="1.2">DIVINE / NG</text>
+  <text x="496" y="72" fill="#a1e3b0" font-family="'DM Mono', 'Courier New', monospace" font-size="16" letter-spacing="1.2">PORTFOLIO REGISTER</text>
+  <text x="72" y="153" fill="#a1e3b0" font-family="'DM Mono', 'Courier New', monospace" font-size="17">BACKEND ENGINEER</text>
+  <text x="72" y="233" fill="#e5ece7" font-family="'DM Mono', 'Courier New', monospace" font-size="53" letter-spacing="-3">Divine</text>
+  <text x="72" y="294" fill="#e5ece7" font-family="'DM Mono', 'Courier New', monospace" font-size="53" letter-spacing="-3">Afolayan<tspan fill="#a1e3b0">.</tspan></text>
+  <text x="72" y="350" fill="#c0cbc3" font-family="Manrope, Arial, sans-serif" font-size="20">Reliable APIs, developer tools,</text>
+  <text x="72" y="380" fill="#c0cbc3" font-family="Manrope, Arial, sans-serif" font-size="20">and intelligent systems.</text>
+  <circle cx="81" cy="427" r="5" fill="#5dba7e" />
+  <text x="98" y="433" fill="#a6b3aa" font-family="'DM Mono', 'Courier New', monospace" font-size="14">AVAILABLE FOR OPPORTUNITIES</text>
+  <text x="496" y="137" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="13" letter-spacing="1">ENTRY</text>
+  <text x="560" y="137" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="13" letter-spacing="1">PROJECT</text>
+  <text x="972" y="137" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="13" letter-spacing="1">STACK</text>
+  <path d="M496 155h622M496 233h622M496 311h622M496 389h622M496 467h622" stroke="#344239" />
+  <g font-family="'DM Mono', 'Courier New', monospace">
+    <text x="496" y="202" fill="#f0bd68" font-size="15">01</text>
+    <text x="560" y="202" fill="#e5ece7" font-size="19">CLI Task Scheduler</text>
+    <text x="972" y="202" fill="#a6b3aa" font-size="14">PYTHON</text>
+    <text x="496" y="280" fill="#f0bd68" font-size="15">02</text>
+    <text x="560" y="280" fill="#e5ece7" font-size="19">File Organizer</text>
+    <text x="972" y="280" fill="#a6b3aa" font-size="14">PYTHON</text>
+    <text x="496" y="358" fill="#f0bd68" font-size="15">03</text>
+    <text x="560" y="358" fill="#e5ece7" font-size="19">Notes API</text>
+    <text x="972" y="358" fill="#a6b3aa" font-size="14">GO / SQLITE</text>
+    <text x="496" y="436" fill="#f0bd68" font-size="15">04</text>
+    <text x="560" y="436" fill="#e5ece7" font-size="19">Ascii Motion</text>
+    <text x="972" y="436" fill="#a6b3aa" font-size="14">PYTHON</text>
+  </g>
+  <text x="496" y="546" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="14">GO · PYTHON · APIS · SYSTEMS</text>
+  <path d="M496 560h622" stroke="#344239" />
 </svg>
