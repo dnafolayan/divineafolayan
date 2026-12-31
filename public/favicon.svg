@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="1" y="1" width="62" height="62" fill="#0b100f" stroke="#344239" stroke-width="2" />
-  <text x="32" y="39" fill="#a1e3b0" font-family="'DM Mono', 'Courier New', monospace" font-size="20" font-weight="500" letter-spacing="-2" text-anchor="middle">DA</text>
-  <path d="M9 52h46" stroke="#f0bd68" stroke-width="2" />
+  <rect x="1" y="1" width="62" height="62" fill="#090909" stroke="#353535" stroke-width="2" />
+  <text x="32" y="39" fill="#d7d7d7" font-family="'DM Mono', 'Courier New', monospace" font-size="20" font-weight="500" letter-spacing="-2" text-anchor="middle">DA</text>
+  <path d="M9 52h46" stroke="#a0a0a0" stroke-width="2" />
 </svg>

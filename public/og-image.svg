@@ -1,36 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
   <title id="title">Divine Afolayan | Backend Engineer</title>
-  <desc id="description">A dark work ledger introducing Divine Afolayan and listing selected engineering projects.</desc>
-  <rect width="1200" height="630" fill="#0b100f" />
-  <rect x="36" y="34" width="1128" height="562" fill="#111916" stroke="#344239" />
-  <path d="M36 93h1128M452 93v503" stroke="#344239" />
-  <text x="72" y="72" fill="#a6b3aa" font-family="'DM Mono', 'Courier New', monospace" font-size="16" letter-spacing="1.2">DIVINE / NG</text>
-  <text x="496" y="72" fill="#a1e3b0" font-family="'DM Mono', 'Courier New', monospace" font-size="16" letter-spacing="1.2">PORTFOLIO REGISTER</text>
-  <text x="72" y="153" fill="#a1e3b0" font-family="'DM Mono', 'Courier New', monospace" font-size="17">BACKEND ENGINEER</text>
-  <text x="72" y="233" fill="#e5ece7" font-family="'DM Mono', 'Courier New', monospace" font-size="53" letter-spacing="-3">Divine</text>
-  <text x="72" y="294" fill="#e5ece7" font-family="'DM Mono', 'Courier New', monospace" font-size="53" letter-spacing="-3">Afolayan<tspan fill="#a1e3b0">.</tspan></text>
-  <text x="72" y="350" fill="#c0cbc3" font-family="Manrope, Arial, sans-serif" font-size="20">Reliable APIs, developer tools,</text>
-  <text x="72" y="380" fill="#c0cbc3" font-family="Manrope, Arial, sans-serif" font-size="20">and intelligent systems.</text>
-  <circle cx="81" cy="427" r="5" fill="#5dba7e" />
-  <text x="98" y="433" fill="#a6b3aa" font-family="'DM Mono', 'Courier New', monospace" font-size="14">AVAILABLE FOR OPPORTUNITIES</text>
-  <text x="496" y="137" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="13" letter-spacing="1">ENTRY</text>
-  <text x="560" y="137" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="13" letter-spacing="1">PROJECT</text>
-  <text x="972" y="137" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="13" letter-spacing="1">STACK</text>
-  <path d="M496 155h622M496 233h622M496 311h622M496 389h622M496 467h622" stroke="#344239" />
-  <g font-family="'DM Mono', 'Courier New', monospace">
-    <text x="496" y="202" fill="#f0bd68" font-size="15">01</text>
-    <text x="560" y="202" fill="#e5ece7" font-size="19">CLI Task Scheduler</text>
-    <text x="972" y="202" fill="#a6b3aa" font-size="14">PYTHON</text>
-    <text x="496" y="280" fill="#f0bd68" font-size="15">02</text>
-    <text x="560" y="280" fill="#e5ece7" font-size="19">File Organizer</text>
-    <text x="972" y="280" fill="#a6b3aa" font-size="14">PYTHON</text>
-    <text x="496" y="358" fill="#f0bd68" font-size="15">03</text>
-    <text x="560" y="358" fill="#e5ece7" font-size="19">Notes API</text>
-    <text x="972" y="358" fill="#a6b3aa" font-size="14">GO / SQLITE</text>
-    <text x="496" y="436" fill="#f0bd68" font-size="15">04</text>
-    <text x="560" y="436" fill="#e5ece7" font-size="19">Ascii Motion</text>
-    <text x="972" y="436" fill="#a6b3aa" font-size="14">PYTHON</text>
-  </g>
-  <text x="496" y="546" fill="#77867d" font-family="'DM Mono', 'Courier New', monospace" font-size="14">GO · PYTHON · APIS · SYSTEMS</text>
-  <path d="M496 560h622" stroke="#344239" />
+  <desc id="description">Divine Afolayan's profile and selected project register, generated from the portfolio project data.</desc>
+  <style>
+    .mono { font-family: 'DM Mono', 'Courier New', monospace; }
+    .sans { font-family: Manrope, Arial, sans-serif; }
+    .quiet { fill: #858585; font-size: 12px; letter-spacing: 1px; }
+    .ink { fill: #ededed; }
+    .muted { fill: #a0a0a0; }
+    .action { fill: #d7d7d7; }
+    .index { fill: #a0a0a0; font: 13px 'DM Mono', 'Courier New', monospace; }
+    .project { fill: #ededed; font: 15px 'DM Mono', 'Courier New', monospace; }
+    .stack { fill: #a0a0a0; font: 11px 'DM Mono', 'Courier New', monospace; }
+  </style>
+  <rect width="1200" height="630" fill="#090909" />
+  <path d="M32 31h1136v568H32z" fill="#141414" stroke="#353535" />
+  <path d="M32 89h1136M450 89v510" stroke="#353535" />
+
+  <rect x="54" y="45" width="30" height="30" fill="#141414" stroke="#bcbcbc" />
+  <text x="69" y="65" class="mono action" font-size="11" text-anchor="middle">DA</text>
+  <text x="97" y="64" class="mono ink" font-size="13">Divine Afolayan</text>
+  <text x="235" y="64" class="mono quiet">/portfolio</text>
+  <text x="664" y="64" class="mono muted" font-size="11">Profile</text>
+  <text x="744" y="64" class="mono muted" font-size="11">Toolkit</text>
+  <text x="824" y="64" class="mono muted" font-size="11">Projects</text>
+  <text x="1078" y="64" class="mono action" font-size="11">Contact ↗</text>
+
+  <path d="M54 117h374M474 117h652" stroke="#353535" />
+  <text x="54" y="141" class="mono quiet">PROFILE</text>
+  <text x="342" y="141" class="mono quiet" text-anchor="end">DIVINE / NG</text>
+  <text x="54" y="211" class="mono ink" font-size="46" letter-spacing="-2">Divine</text>
+  <text x="54" y="264" class="mono ink" font-size="46" letter-spacing="-2">Afolayan<tspan class="action">.</tspan></text>
+  <text x="54" y="295" class="mono action" font-size="13">Backend engineer / Nigeria</text>
+  <text x="54" y="341" class="sans" fill="#c9c9c9" font-size="15">I build reliable APIs, developer tools, and</text>
+  <text x="54" y="364" class="sans" fill="#c9c9c9" font-size="15">intelligent systems that make complex things</text>
+  <text x="54" y="387" class="sans" fill="#c9c9c9" font-size="15">feel simple.</text>
+  <circle cx="61" cy="420" r="4" fill="#bcbcbc" />
+  <text x="74" y="424" class="mono muted" font-size="11">Available for opportunities</text>
+  <rect x="54" y="464" width="168" height="42" fill="#d7d7d7" />
+  <text x="68" y="490" class="mono" fill="#090909" font-size="11">Explore projects ↗</text>
+  <text x="242" y="490" class="mono muted" font-size="11">GitHub ↗</text>
+  <path d="M54 548h374" stroke="#353535" />
+  <text x="54" y="573" class="mono quiet" font-size="10">BASE / NIGERIA</text>
+  <text x="428" y="573" class="mono quiet" font-size="10" text-anchor="end">BACKEND · SYSTEMS · PRODUCT</text>
+
+  <text x="486" y="139" class="mono ink" font-size="16">Project register</text>
+  <text x="1126" y="139" class="mono quiet" text-anchor="end">05 / RECORDS</text>
+  <text x="486" y="175" class="mono quiet" font-size="10">ENTRY</text>
+  <text x="548" y="175" class="mono quiet" font-size="10">PROJECT</text>
+  <text x="951" y="175" class="mono quiet" font-size="10">STACK</text>
+  <text x="1126" y="175" class="mono quiet" font-size="10" text-anchor="end">OPEN</text>
+  <path d="M486 191h640" stroke="#353535" />
+  <text x="486" y="221" class="index">01</text>
+  <text x="548" y="221" class="project">Ascii Motion</text>
+  <text x="951" y="221" class="stack">Python · PIL</text>
+  <path d="m1107 213 8-8 8 8m-8-8v16" fill="none" stroke="#d7d7d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M486 259h640" stroke="#353535" />
+  <text x="486" y="289" class="index">02</text>
+  <text x="548" y="289" class="project">Relay</text>
+  <text x="951" y="289" class="stack">Python · FastAPI</text>
+  <path d="m1107 281 8-8 8 8m-8-8v16" fill="none" stroke="#d7d7d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M486 327h640" stroke="#353535" />
+  <text x="486" y="357" class="index">03</text>
+  <text x="548" y="357" class="project">CLI Task Scheduler</text>
+  <text x="951" y="357" class="stack">Python · argparse</text>
+  <path d="m1107 349 8-8 8 8m-8-8v16" fill="none" stroke="#d7d7d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M486 395h640" stroke="#353535" />
+  <text x="486" y="425" class="index">04</text>
+  <text x="548" y="425" class="project">File Organizer</text>
+  <text x="951" y="425" class="stack">Python · os</text>
+  <path d="m1107 417 8-8 8 8m-8-8v16" fill="none" stroke="#d7d7d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M486 463h640" stroke="#353535" />
+  <text x="486" y="493" class="index">05</text>
+  <text x="548" y="493" class="project">Notes API</text>
+  <text x="951" y="493" class="stack">Go · Gin</text>
+  <path d="m1107 485 8-8 8 8m-8-8v16" fill="none" stroke="#d7d7d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M486 532h640" stroke="#353535" />
+  <text x="486" y="561" class="mono quiet" font-size="10">05 PROJECT RECORDS</text>
+  <text x="1126" y="561" class="mono quiet" font-size="10" text-anchor="end">PORTFOLIO / INDEX</text>
 </svg>

@@ -9,7 +9,7 @@ related_targets: ["src/index.css","src/sections/Hero.tsx","src/sections/Projects
 
 **THESIS:** A single work ledger makes Divine's profile and selected engineering work legible in one uninterrupted field. The page refuses the portfolio default of a slogan over decorative cards.
 
-**OWN-WORLD:** A dark terminal ledger: blue-black work surfaces, pale indexed text, and restrained green and amber state marks. Ruled rows carry projects; controls and navigation read as ledger commands. The palette and fixed-width working labels recur across the whole page.
+**OWN-WORLD:** A monochrome terminal ledger: near-black work surfaces, pale gray text, silver actions, and gray indexes. Ruled rows carry projects; controls and navigation read as ledger commands. The palette and fixed-width working labels recur across the whole page.
 
 **STORY:** Hiring teams understand Divine's backend focus, scan real projects immediately, open repositories for detail, then reach his contact links. No fabricated outcomes or credentials.
 

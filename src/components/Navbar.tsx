@@ -32,6 +32,7 @@ function Navbar() {
                         <li><a href="#about" onClick={closeMenu}>Profile</a></li>
                         <li><a href="#skills" onClick={closeMenu}>Toolkit</a></li>
                         <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
+                        <li className="mobile-nav-contact"><a href="#contact" onClick={closeMenu}>Contact</a></li>
                     </ul>
                 </nav>
                 <a className="nav-cta" href="#contact" onClick={closeMenu}>
