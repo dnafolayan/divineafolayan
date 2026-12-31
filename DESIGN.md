@@ -10,8 +10,11 @@ colors:
   quiet: "#858585"
   action: "#d7d7d7"
   action-edge: "#bcbcbc"
+  accent: "#b8f56a"
+  accent-edge: "#8ebd4d"
+  accent-wash: "rgba(184, 245, 106, .12)"
   index: "#a0a0a0"
-  focus: "#ffffff"
+  focus: "#b8f56a"
   line: "#353535"
 typography:
   display:
@@ -47,7 +50,7 @@ spacing:
   lg: "2rem"
 components:
   primary-action:
-    backgroundColor: "{colors.action}"
+    backgroundColor: "{colors.accent}"
     textColor: "{colors.ground}"
     rounded: "{rounded.none}"
     padding: "0.7rem 0.95rem"
@@ -64,7 +67,7 @@ components:
 ## Overview
 **Creative North Star: "Workshop Ledger"**
 
-The page reads as one continuous work register: the profile and projects sit in adjoining ruled surfaces, followed by similarly indexed sections. Its near-black ground and pale-gray text keep the information field calm, while silver marks actions and medium gray marks entry numbers.
+The page reads as one continuous work register: the profile and projects sit in adjoining ruled surfaces, followed by similarly indexed sections. Its near-black ground and pale-gray text keep the information field calm, while signal green marks priority actions and medium gray marks entry numbers.
 
 Fixed-width labels and commands provide the terminal character; Manrope carries longer reading and large section statements. Motion enters as a paced sequence for the opening record and restrained reveals for later sections. Content remains readable when reduced motion is requested.
 
@@ -74,7 +77,7 @@ Fixed-width labels and commands provide the terminal character; Manrope carries 
 - Monospace commands and neutral state marks sit beside readable sans-serif prose.
 
 ## Colors
-The palette stays fully neutral, using silver for active affordances and gray for indexed markers.
+The palette uses charcoal and silver as its base, with a sharp green accent reserved for high priority actions and status cues.
 
 ### Primary
 - **Carbon Ground** (#090909): Page background and header.
@@ -83,13 +86,16 @@ The palette stays fully neutral, using silver for active affordances and gray fo
 - **Silver Ink** (#ededed): Primary headings and project names.
 - **Mid Gray** (#a0a0a0): Supporting copy, secondary navigation, and indices.
 - **Quiet Gray** (#858585): Metadata and low-priority labels.
-- **Action Silver** (#d7d7d7): Primary action fill and active links.
-- **Edge Silver** (#bcbcbc): Availability indicator and secondary borders.
-- **Focus White** (#ffffff): Keyboard focus outline.
+- **Action Silver** (#d7d7d7): Neutral secondary action and supporting emphasis.
+- **Edge Silver** (#bcbcbc): Secondary borders.
+- **Signal Green** (#b8f56a): Primary action, active affordances, availability, and key emphasis.
+- **Signal Edge** (#8ebd4d): Borders around green actions and marks.
+- **Signal Wash** (rgba(184, 245, 106, .12)): Subtle hover highlight for selected rows.
+- **Focus Green** (#b8f56a): Keyboard focus outline.
 - **Rule Gray** (#353535): Structural borders and dividers.
 
 ### Named Rules
-**The Silver Action Rule.** Silver identifies actions and active states; mid gray identifies indexed items. Use brightness and position to separate roles without introducing hue.
+**The Signal Accent Rule.** Green identifies the most important actions, active states, and availability. Keep large surfaces charcoal or silver, and use mid gray for indexed items so the accent stays rare and easy to scan.
 
 ## Typography
 **Display / Body / Label-Mono Fonts:** DM Mono with SFMono-Regular and Consolas fallbacks for display and labels; Manrope with sans-serif fallback for body and most section headings. The fixed-width face gives the ledger its working notation, while Manrope keeps paragraph copy open and readable.
@@ -105,29 +111,29 @@ The palette stays fully neutral, using silver for active affordances and gray fo
 Use a centered page width capped at 1240px. The opening record divides into profile and project-register columns; subsequent sections use ruled rows, modest grids, and generous vertical section spacing (typically 5–8.25rem). The desktop navigation uses a three-part grid. At 900px the page narrows to a 760px cap and navigation becomes a menu; at 640px the opening spread stacks, and at 370px the portrait and copy stack. Common content gutters are 2rem on wide screens, 1.5rem below 900px, and 1rem below 640px.
 
 ## Elevation & Depth
-The system is flat and structural: surfaces are separated by tonal shifts and 1px rules, without card shadows. The availability indicator has a small silver halo (0 0 0 3px rgba(215, 215, 215, .12)); keep that glow tied to the status dot.
+The system is flat and structural: surfaces are separated by tonal shifts and 1px rules, without card shadows. The availability indicator has a small green halo (0 0 0 3px rgba(184, 245, 106, .12)); keep that glow tied to the status dot.
 
 ## Shapes
-Panels, controls, portrait frame, and brand mark use square corners. Thin gray rules define edges. Rows can shift 4px and gain a translucent silver wash on hover or keyboard focus.
+Panels, controls, portrait frame, and brand mark use square corners. Thin gray rules define edges. Rows can shift 4px and gain a translucent green wash on hover or keyboard focus.
 
 ## Components
-**Navigation.** A compact command strip uses a bordered header, square DA mark, muted monospace links, and silver contact action. Below 900px the links move into a square bordered toggle and a surface-colored dropdown aligned to the page gutters. On phones the brand stays left and the toggle stays right; the left-aligned menu includes Contact and scrolls within short viewports. Links brighten to silver on hover; keyboard focus uses the shared white outline.
+**Navigation.** A compact command strip uses a bordered header, square DA mark, muted monospace links, and green contact action. Below 900px the links move into a square bordered toggle and a surface-colored dropdown aligned to the page gutters. On phones the brand stays left and the toggle stays right; the left-aligned menu includes Contact and scrolls within short viewports. Links brighten to green on hover; keyboard focus uses the shared green outline.
 
-**Primary action.** A square silver-filled link carries a compact monospace label and arrow. It has a 46px minimum height and tight horizontal padding; hover makes the fill transparent and the text silver. Quiet companion links remain muted until hover.
+**Primary action.** A square green-filled link carries a compact monospace label and arrow. It has a 46px minimum height and tight horizontal padding; hover makes the fill transparent and the text green. Quiet companion links remain muted until hover.
 
-**Project register row.** The opening register uses a numbered grid row with title, optional stack, and arrow. Fine separators divide entries; hover or focus applies a subtle silver wash and a 4px horizontal shift.
+**Project register row.** The opening register uses a numbered grid row with title, optional stack, and arrow. Fine separators divide entries; hover or focus applies a subtle green wash and a 4px horizontal shift.
 
-**Project entry.** The full project list uses a gray index, Manrope title and description, muted technology labels, and a silver repository action. Entries are separated by soft rules and collapse to two columns on narrow screens.
+**Project entry.** The full project list uses a gray index, Manrope title and description, muted technology labels, and a green repository action. Entries are separated by soft rules and collapse to two columns on narrow screens.
 
 **Ledger panel.** Profile and contact panels use the work-surface fill, square outline, and internal ruled dividers. Keep padding responsive, with the profile and register sharing a central dividing rule on wide screens.
 
 ## Do's and Don'ts
 ### Do:
 - **Do** use the carbon ground (#090909), graphite surface (#141414), and silver ink (#ededed) as the page's base contrast.
-- **Do** reserve action silver (#d7d7d7) for active links and primary actions, and mid gray (#a0a0a0) for indexed markers.
+- **Do** reserve signal green (#b8f56a) for primary actions, active links, availability, and focus; keep mid gray (#a0a0a0) for indexed markers.
 - **Do** use 1px rules and square edges to structure panels and rows.
 - **Do** use DM Mono for compact labels and commands, with Manrope for prose.
 
 ### Don't:
 - **Don't** add rounded card silhouettes or shadow-heavy elevation; the shipped surfaces rely on square outlines and tonal layering.
-- **Don't** introduce blue or saturated accents; the shipped palette uses neutral value and contrast for hierarchy.
+- **Don't** spread signal green across large surfaces or routine body copy; it should pull attention to key actions and state.

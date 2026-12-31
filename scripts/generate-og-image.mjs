@@ -26,7 +26,7 @@ const projectRows = visibleProjects.map((project, index) => {
         `<text x="486" y="${baseline}" class="index">${escapeXml(String(project.id).padStart(2, "0"))}</text>`,
         `<text x="548" y="${baseline}" class="project">${escapeXml(project.title)}</text>`,
         `<text x="951" y="${baseline}" class="stack">${escapeXml(technologies)}</text>`,
-        `<path d="m1107 ${baseline - 8} 8-8 8 8m-8-8v16" fill="none" stroke="#d7d7d7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />`,
+        `<path d="m1107 ${baseline - 8} 8-8 8 8m-8-8v16" fill="none" stroke="#b8f56a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />`,
     ].join("\n  ");
 }).join("\n  ");
 
@@ -45,6 +45,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
     .ink { fill: #ededed; }
     .muted { fill: #a0a0a0; }
     .action { fill: #d7d7d7; }
+    .accent { fill: #b8f56a; }
     .index { fill: #a0a0a0; font: 13px 'DM Mono', 'Courier New', monospace; }
     .project { fill: #ededed; font: 15px 'DM Mono', 'Courier New', monospace; }
     .stack { fill: #a0a0a0; font: 11px 'DM Mono', 'Courier New', monospace; }
@@ -53,27 +54,27 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <path d="M32 31h1136v568H32z" fill="#141414" stroke="#353535" />
   <path d="M32 89h1136M450 89v510" stroke="#353535" />
 
-  <rect x="54" y="45" width="30" height="30" fill="#141414" stroke="#bcbcbc" />
-  <text x="69" y="65" class="mono action" font-size="11" text-anchor="middle">DA</text>
+  <rect x="54" y="45" width="30" height="30" fill="#141414" stroke="#8ebd4d" />
+  <text x="69" y="65" class="mono accent" font-size="11" text-anchor="middle">DA</text>
   <text x="97" y="64" class="mono ink" font-size="13">Divine Afolayan</text>
   <text x="235" y="64" class="mono quiet">/portfolio</text>
   <text x="664" y="64" class="mono muted" font-size="11">Profile</text>
   <text x="744" y="64" class="mono muted" font-size="11">Toolkit</text>
   <text x="824" y="64" class="mono muted" font-size="11">Projects</text>
-  <text x="1078" y="64" class="mono action" font-size="11">Contact ↗</text>
+  <text x="1078" y="64" class="mono accent" font-size="11">Contact ↗</text>
 
   <path d="M54 117h374M474 117h652" stroke="#353535" />
   <text x="54" y="141" class="mono quiet">PROFILE</text>
   <text x="342" y="141" class="mono quiet" text-anchor="end">DIVINE / NG</text>
   <text x="54" y="211" class="mono ink" font-size="46" letter-spacing="-2">Divine</text>
-  <text x="54" y="264" class="mono ink" font-size="46" letter-spacing="-2">Afolayan<tspan class="action">.</tspan></text>
-  <text x="54" y="295" class="mono action" font-size="13">Backend engineer / Nigeria</text>
+  <text x="54" y="264" class="mono ink" font-size="46" letter-spacing="-2">Afolayan<tspan class="accent">.</tspan></text>
+  <text x="54" y="295" class="mono accent" font-size="13">Backend engineer / Nigeria</text>
   <text x="54" y="341" class="sans" fill="#c9c9c9" font-size="15">I build reliable APIs, developer tools, and</text>
   <text x="54" y="364" class="sans" fill="#c9c9c9" font-size="15">intelligent systems that make complex things</text>
   <text x="54" y="387" class="sans" fill="#c9c9c9" font-size="15">feel simple.</text>
-  <circle cx="61" cy="420" r="4" fill="#bcbcbc" />
+  <circle cx="61" cy="420" r="4" fill="#b8f56a" />
   <text x="74" y="424" class="mono muted" font-size="11">Available for opportunities</text>
-  <rect x="54" y="464" width="168" height="42" fill="#d7d7d7" />
+  <rect x="54" y="464" width="168" height="42" fill="#b8f56a" />
   <text x="68" y="490" class="mono" fill="#090909" font-size="11">Explore projects ↗</text>
   <text x="242" y="490" class="mono muted" font-size="11">GitHub ↗</text>
   <path d="M54 548h374" stroke="#353535" />
