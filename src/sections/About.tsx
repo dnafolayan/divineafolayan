@@ -1,5 +1,6 @@
 import portrait from "../assets/me.jpg";
 import ArrowIcon from "../components/ArrowIcon";
+import BlurHashImage from "../components/BlurHashImage";
 
 function About() {
     return (
@@ -10,7 +11,7 @@ function About() {
                 </div>
                 <div className="about-layout">
                     <figure className="portrait-record">
-                        <img src={portrait} alt="Divine Afolayan" />
+                        <BlurHashImage src={portrait} alt="Divine Afolayan" hash="003uo}" />
                         <figcaption><span>DIVINE AFOLAYAN</span><span>BASED IN NIGERIA</span></figcaption>
                     </figure>
                     <div className="about-copy">
